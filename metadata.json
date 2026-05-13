@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake & Synth",
+  "description": "A cyberpunk-themed app combining a classic Snake game with an AI-generated music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
